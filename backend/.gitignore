@@ -1,0 +1,19 @@
+# Python environment
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+ENV/
+
+# Environment Secrets
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.DS_Store
